@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stop Watch</title>
+  <style>
+    /* Basic Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Page layout */
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* Counter container */
+    div {
+      text-align: center;
+      background-color: white;
+      padding: 40px 60px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Heading */
+    h1 {
+      font-size: 2rem;
+      color: #333;
+      margin-bottom: 15px;
+    }
+
+    /* Counter display */
+    #display {
+      font-size: 3rem;
+      color: #222;
+      margin-bottom: 25px;
+      font-weight: bold;
+    }
+
+    /* Button group */
+    button {
+      padding: 10px 20px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin: 0 8px;
+      transition: 0.3s ease;
+    }
+
+    /* Button styles */
+    button:nth-child(1) {
+      background-color: #4CAF50;
+      color: white;
+    }
+    button:nth-child(2) {
+      background-color: #f0ad4e;
+      color: white;
+    }
+    button:nth-child(3) {
+      background-color: #d9534f;
+      color: white;
+    }
+
+    /* Hover effect */
+    button:hover {
+      transform: scale(1.05);
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+    <div>
+        <div>
+            <h1>Counter</h1>
+            <p id="display">0</p>
+            <div>
+                <button onclick = "inBtn()">Increment</button>
+                <button onclick="resBtn()">Reset</button>
+                <button onclick="deBtn()">Decrement</button>
+            </div>
+        </div>
+    </div>
+  <script src="cntr.js"></script>
+</body>
+</html>
